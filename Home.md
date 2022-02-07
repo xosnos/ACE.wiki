@@ -1,4 +1,4 @@
-Welcome to the ACE wiki!
+## Welcome to the ACE wiki!
 
 # Table of Contents
 
