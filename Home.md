@@ -8,6 +8,6 @@
 
 [3. APIs and Controller](https://github.com/xosnos/ACE/wiki/3.-APIs-and-Controller)
 
-[4. View UI/UX](https://github.com/xosnos/ACE/wiki/4.-View-UI/UX)
+[4. View UI/UX](https://github.com/xosnos/ACE/wiki/4.-View-UIUX)
 
 [5. Team Roster](https://github.com/xosnos/ACE/wiki/5.-Team-Roster)
