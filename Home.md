@@ -1,6 +1,6 @@
-## Welcome to the ACE wiki!
+# Welcome to the ACE wiki!
 
-# Table of Contents
+## Table of Contents
 
 [1. Getting Started](https://github.com/xosnos/ACE/wiki/1.-Getting-Started)
 
